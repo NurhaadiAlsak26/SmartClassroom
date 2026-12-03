@@ -1,0 +1,15 @@
+PROYEK SMART CLASSROOM
+Nama : Muhammad Nurhaadi Alsak
+NIM  : 2622026
+
+Link GitHub:
+Belum diunggah ke GitHub.
+
+Setelah file Smart_Classroom_ESP32.ino diunggah ke repositori GitHub:
+1. Buka repositori GitHub Anda.
+2. Salin URL repositori (contoh format: https://github.com/username/nama-repositori).
+3. Ganti keterangan "Belum diunggah ke GitHub" di file ini dengan URL repositori yang sebenarnya.
+
+Catatan:
+File kode program Arduino IDE disertakan terpisah dengan nama Smart_Classroom_ESP32.ino.
+Jangan menuliskan URL GitHub contoh sebagai tautan asli sebelum repositori benar-benar dibuat.
